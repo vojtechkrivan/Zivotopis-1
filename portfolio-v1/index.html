@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vojtěch Křivan – Osobní portfolio">
+  <title>Vojtěch Křivan</title>
+  <link rel="preload" href="style.css" as="style">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <nav class="nav container">
+    <a href="#hero" class="logo">
+      <span class="logo-badge">VK</span>
+      Vojtěch Křivan
+    </a>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+    <ul class="nav-links" id="navLinks" role="list">
+      <li><a href="#about">O mně</a></li>
+      <li><a href="#skills">Dovednosti</a></li>
+      <li><a href="#projects">Projekty</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="hero" class="hero-section">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow">Ahoj, jsem</p>
+        <h1>Vojtěch<br>Křivan</h1>
+        <p class="tagline">Student SPŠ Tábor &middot; Web Developer &middot; Hardware Nadšenec</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn primary">Projekty</a>
+          <a href="#about" class="btn outline">O mně</a>
+        </div>
+      </div>
+      <div class="hero-avatar" aria-hidden="true">
+        <!-- PLACEHOLDER: Nahraď za <img src="img/foto.jpg" alt="Foto Vojtěcha Křivana"> -->
+        <div class="avatar">
+          <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- O MNĚ -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2>O mně</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>
+            </svg>
+          </div>
+          <h3>Kdo jsem</h3>
+          <p><!-- PLACEHOLDER: Věk, škola, obor, co tě baví. -->
+             Student Technického lycea na SPŠ Tábor. Baví mě programování, hardware a tvoření věcí.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>
+            </svg>
+          </div>
+          <h3>Cíle</h3>
+          <p><!-- PLACEHOLDER: Kde se vidíš za 5 let? -->
+             Chci se specializovat na embedded systems a IoT – projekty, kde hardware potkává software.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="9" y1="18" x2="15" y2="18"/><line x1="10" y1="22" x2="14" y2="22"/>
+              <path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/>
+            </svg>
+          </div>
+          <h3>Motivace</h3>
+          <p><!-- PLACEHOLDER: Tvoje motivace a „proč". -->
+             Fascinuje mě možnost vytvořit něco z ničeho. Programování pro mě není jen práce – je to způsob myšlení.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOVEDNOSTI -->
+  <section id="skills" class="section alt">
+    <div class="container">
+      <h2>Dovednosti</h2>
+      <div class="skill-groups">
+        <div class="skill-group">
+          <h3>Programování</h3>
+          <div class="tags">
+            <span class="tag green">Python</span>
+            <span class="tag green">C / C++</span>
+            <span class="tag teal">JavaScript</span>
+            <span class="tag">Java</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Web</h3>
+          <div class="tags">
+            <span class="tag green">HTML5</span>
+            <span class="tag green">CSS3</span>
+            <span class="tag teal">Vanilla JS</span>
+            <span class="tag">React</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Hardware</h3>
+          <div class="tags">
+            <span class="tag green">Arduino</span>
+            <span class="tag green">ESP32</span>
+            <span class="tag teal">Raspberry Pi</span>
+            <span class="tag teal">Elektronika</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <h3>Nástroje</h3>
+          <div class="tags">
+            <span class="tag green">Git</span>
+            <span class="tag green">VS Code</span>
+            <span class="tag teal">Linux</span>
+            <span class="tag">Docker</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJEKTY -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Projekty</h2>
+      <div class="projects">
+
+        <article class="project">
+          <div class="project-thumb green-grad">
+            <span class="badge">v3</span>
+          </div>
+          <div class="project-body">
+            <h3>Osobní web &amp; Portfolio</h3>
+            <p>SPA portfolio s blog systémem, dark mode a admin panelem. Třetí vývojová verze – ukázka progresu od v1 ke v3.</p>
+            <div class="tags sm">
+              <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/[USERNAME]/portfolio" class="plink" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="#" class="plink">Live demo</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PLACEHOLDER: Zkopíruj a vyplň pro další projekt -->
+        <article class="project dashed">
+          <div class="project-thumb placeholder-thumb">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>Další projekt brzy…</h3>
+            <p><!-- PLACEHOLDER: Čeho se týká, jaký byl cíl a co ses naučil. --></p>
+            <div class="tags sm">
+              <span class="tag">Technologie</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-row">
+    <span>
+      <strong>Vojtěch Křivan</strong> &middot;
+      <!-- PLACEHOLDER: Doplň email -->
+      <a href="mailto:[email]@[domena].cz">[email]@[domena].cz</a>
+    </span>
+    <!-- PLACEHOLDER: Nahraď [USERNAME] -->
+    <a href="https://github.com/[USERNAME]" target="_blank" rel="noopener noreferrer" aria-label="GitHub profil">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+      </svg>
+    </a>
+  </div>
+</footer>
+
+<script>
+  const btn = document.getElementById('hamburger');
+  const nav = document.getElementById('navLinks');
+  btn.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    nav.classList.remove('open');
+    btn.setAttribute('aria-expanded', 'false');
+  }));
+</script>
+</body>
+</html>
